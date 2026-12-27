@@ -72,3 +72,35 @@ if ("IntersectionObserver" in window) {
 
   revealTargets.forEach((target) => revealObserver.observe(target));
 }
+
+const viewCount = document.querySelector("#view-count");
+
+async function updateViewCount() {
+  if (!viewCount) return;
+
+  try {
+    const response = await fetch("/api/views", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      cache: "no-store"
+    });
+
+    if (!response.ok) throw new Error("Não foi possível atualizar o contador");
+    const data = await response.json();
+    viewCount.textContent = Number(data.views).toLocaleString("pt-BR");
+  } catch {
+    const fallback = Number(localStorage.getItem("isaqueAdsViews") || 0) + 1;
+    localStorage.setItem("isaqueAdsViews", String(fallback));
+    viewCount.textContent = fallback.toLocaleString("pt-BR");
+  }
+}
+
+updateViewCount();
+
+const heroCoin = document.querySelector("#hero-coin");
+
+if (heroCoin) {
+  window.setInterval(() => {
+    heroCoin.classList.toggle("flipped");
+  }, 4000);
+}

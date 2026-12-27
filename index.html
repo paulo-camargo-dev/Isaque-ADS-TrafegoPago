@@ -29,6 +29,11 @@
         <a href="#resultados">Resultados</a>
         <a href="#faq">FAQ</a>
       </nav>
+      <div class="view-counter" aria-live="polite" title="Visualizações do site">
+        <span class="view-dot"></span>
+        <strong id="view-count">0</strong>
+        <small>visitas</small>
+      </div>
       <a class="header-cta" href="https://wa.me/5511970567411?text=Ol%C3%A1%20Isaque!%20Vi%20seu%20site%20cat%C3%A1logo%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20tr%C3%A1fego%20pago." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.44 0 .06 5.38.06 12c0 2.12.55 4.18 1.6 6L.02 24l6.15-1.61A11.9 11.9 0 0 0 12.05 24h.01C18.68 24 24 18.62 24 12a11.9 11.9 0 0 0-3.48-8.52ZM12.06 22a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.65.96.98-3.56-.24-.37A9.9 9.9 0 1 1 12.06 22Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
         Orçamento no WhatsApp
@@ -42,7 +47,12 @@
       <div class="hero-glow hero-glow-two"></div>
       <div class="container hero-grid">
         <div class="hero-visual" aria-label="ISAQUE ADS - Gestor de Tráfego">
-          <div class="logo-card"><img src="assets/images/isaque-ads-logo.png" alt="ISAQUE ADS - Gestor de Tráfego"></div>
+          <div class="logo-card coin-card" id="hero-coin">
+            <div class="coin-inner">
+              <div class="coin-face coin-front"><img src="assets/images/hero-avatar.png" alt="Atendimento profissional da ISAQUE ADS"></div>
+              <div class="coin-face coin-back"><img src="assets/images/hero-logo-back.png" alt="ISAQUE ADS - Gestor de Tráfego"></div>
+            </div>
+          </div>
         </div>
         <div class="hero-content">
           <p class="eyebrow">Gestão Profissional de Anúncios Online</p>
@@ -147,23 +157,17 @@
         <div class="section-heading">
           <p class="eyebrow">Prova Social</p>
           <h2>Resultados que geram crescimento</h2>
-          <p>Métricas ilustrativas e depoimentos demonstrando o impacto de uma gestão profissional.</p>
+          <p>Métricas e depoimentos demonstrando o impacto de uma gestão profissional.</p>
         </div>
         <div class="testimonial-grid">
-          <article class="testimonial">
-            <p class="metric-label">Vendas Online</p><strong>+R$ 450k</strong><p class="metric-desc">em vendas geradas</p>
-            <blockquote>"Com a gestão da Isaque Ads, saímos da estagnação e passamos a ter um fluxo previsível de pedidos toda semana."</blockquote>
-            <div class="person"><span>RF</span><div><strong>Ricardo Freitas</strong><small>E-commerce (Exemplo)</small></div></div>
+          <article class="proof-card">
+            <img src="assets/images/prova-social-igreja-novo.png" alt="Depoimento do Pastor Eduardo Torres sobre crescimento de 60% no número de membros">
           </article>
-          <article class="testimonial">
-            <p class="metric-label">Retorno (ROAS)</p><strong>4.8x</strong><p class="metric-desc">ROAS médio nas campanhas</p>
-            <blockquote>"Cada real investido voltou multiplicado. O acompanhamento de perto e a clareza nos relatórios fizeram toda a diferença."</blockquote>
-            <div class="person"><span>CM</span><div><strong>Camila Martins</strong><small>Clínica Estética (Exemplo)</small></div></div>
+          <article class="proof-card">
+            <img src="assets/images/prova-social-barbearia.png" alt="Depoimento da Barbearia Astro sobre mais R$ 25 mil em agendamentos gerados">
           </article>
-          <article class="testimonial">
-            <p class="metric-label">Eficiência</p><strong>-38%</strong><p class="metric-desc">no custo por lead</p>
-            <blockquote>"Antes pagávamos caro por contatos desqualificados. Após a auditoria e otimização, nosso WhatsApp recebeu clientes prontos para fechar."</blockquote>
-            <div class="person"><span>TS</span><div><strong>Thiago Souza</strong><small>Prestador de Serviços (Exemplo)</small></div></div>
+          <article class="proof-card">
+            <img src="assets/images/prova-social-camargo-leiser.png" alt="Resultado da CamargoLeiser com redução de 38% no custo por lead">
           </article>
         </div>
       </div>
